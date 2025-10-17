@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Base tweaks */
+html { scroll-behavior: smooth; }
+
+/* Let components set colors with Tailwind classes */
+body { margin: 0; min-height: 100vh; }
